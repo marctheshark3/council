@@ -195,7 +195,24 @@ judgments before exposing peers' conclusions or a preferred answer. Fresh sessio
 and different providers help separate perspectives but do not prove independent
 errors. Disclose identity exposure, prior feedback and author/reviewer overlap.
 
-Verify findings against code, sources and authorized checks before reconciling.
+As each report arrives, check its claims against the frozen snapshot, sources
+and authorized read-only checks. Keep those observations private until all
+first passes are in. Defer edits to the reviewed files until every reviewer in
+the round has finished or stopped. Use an isolated copy for a reproduction
+that would write files. A missing report remains missing evidence.
+
+For code reviews, ask reviewers to flag redundant tests and helpers. When
+requesting a permanent test, name the realistic regression and explain which
+existing check misses it. Direct proof such as a before/after reproduction
+can suffice for a narrow fix or UI polish. Respect required repository tests
+and rubric gates. Do not penalize a proven fix solely for lacking an optional
+test or add code to improve a score.
+
+Before applying fixes, compare the proposed change with the original goal and
+diff. Prefer a smaller repair. If review would materially expand the change,
+pause that expansion and ask the user with the reason and smallest alternative.
+Keep unresolved required findings visible within the existing round budget.
+
 Retain a reproducible minority finding even when the other reviewers missed it;
 answer-voting research is not a license to vote away a demonstrated failure.
 Record stable finding IDs, affected snapshot/paths, supporting evidence and
@@ -215,15 +232,16 @@ For a code review, ask each delegate for a score out of 10 unless the selected
 rubric specifies a different scale. When using `council-rubric`, require its
 per-criterion scores, gate judgments, evidence and explicit stopping-rule result;
 a scalar score alone is insufficient. Include the rubric version, artifact
-snapshot and scorecard references in the review report and PR description.
+snapshot and scorecard references in the review report and any authorized PR description.
 Keep each delegate's results separate, including paired GPT delegates.
 
 Count each full review pass as one round.
 A fresh full review after fixes starts a new round. Label a scoped gate recheck
 as scoped rather than claiming another complete review of the whole artifact.
 
-If the work ends in a pull request, put the results in the PR description.
-Put this section before the model and harness line at the end:
+Report the results in the final reply. When authorized to create or edit
+the PR, also include this section in its description before the final model
+and harness line. For read-only reviews, keep the report in the reply alone.
 
 ```markdown
 ## Council review
@@ -240,8 +258,7 @@ Rounds: 2
 The table is a format example, not a model availability or option guarantee.
 Use actual model IDs and settings for each round; note changes between rounds.
 If a delegate gives no score, write `no score`. Do not invent one.
-If the PR is open, edit the description. Do not post a comment for this.
-If there is no PR, put the same results in the final reply only.
+Do not post a separate PR comment for the report.
 
 If you agree with their recommendations, make authorized changes and request a
 fresh review of the affected scope. With an approved rubric, use its reopening,
