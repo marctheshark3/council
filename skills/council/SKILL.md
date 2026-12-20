@@ -232,15 +232,16 @@ For a code review, ask each delegate for a score out of 10 unless the selected
 rubric specifies a different scale. When using `council-rubric`, require its
 per-criterion scores, gate judgments, evidence and explicit stopping-rule result;
 a scalar score alone is insufficient. Include the rubric version, artifact
-snapshot and scorecard references in the review report and PR description.
+snapshot and scorecard references in the review report and any authorized PR description.
 Keep each delegate's results separate, including paired GPT delegates.
 
 Count each full review pass as one round.
 A fresh full review after fixes starts a new round. Label a scoped gate recheck
 as scoped rather than claiming another complete review of the whole artifact.
 
-If the work ends in a pull request, put the results in the PR description.
-Put this section before the model and harness line at the end:
+Report the results in the final reply. When authorized to create or edit
+the PR, also include this section in its description before the final model
+and harness line. For read-only reviews, keep the report in the reply alone.
 
 ```markdown
 ## Council review
@@ -257,8 +258,7 @@ Rounds: 2
 The table is a format example, not a model availability or option guarantee.
 Use actual model IDs and settings for each round; note changes between rounds.
 If a delegate gives no score, write `no score`. Do not invent one.
-If the PR is open, edit the description. Do not post a comment for this.
-If there is no PR, put the same results in the final reply only.
+Do not post a separate PR comment for the report.
 
 If you agree with their recommendations, make authorized changes and request a
 fresh review of the affected scope. With an approved rubric, use its reopening,
