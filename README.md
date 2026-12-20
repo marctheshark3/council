@@ -205,6 +205,9 @@ shared inputs, distinct configurations, comparisons and failure handling.
   require explicit authorization for another harness or paid/priority fallback.
 - Keep reviewers independent and read-only; use fresh review tasks instead of
   builder sessions. Report author/reviewer overlap and evidence limits honestly.
+- Check findings as they arrive against the frozen snapshot. Defer edits until
+  the round ends. Keep required tests, justify additional coverage by the
+  regression it catches, and pause material scope growth for a decision.
 - Use global finite budgets. Workshop defaults to one plan review, one final
   review and at most one shared full/scoped recheck—not three rounds per phase.
 - Default to two active builders and three builder launches for a single team,

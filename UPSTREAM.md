@@ -15,6 +15,12 @@ independent reviews, separate scores, useful disagreement, and follow-up reviews
 without scope creep. The copyright and full MIT terms remain in
 [`skills/council/LICENSE`](skills/council/LICENSE) and the root license.
 
+We also adapted [T Stack's later Council guidance](https://github.com/t3dotgg/tstack/blob/b4260d887cf22bd26617cdf86847138577d46414/skills/council/SKILL.md#L15-L27)
+on checking early reports against a fixed snapshot, avoiding redundant tests
+and stopping material scope growth. The [Sol Loop review brief](https://github.com/t3dotgg/tstack/blob/b4260d887cf22bd26617cdf86847138577d46414/skills/sol-loop/SKILL.md#L46-L49)
+informs the regression and coverage questions. Our evidence requirements
+and finite stopping rules still govern acceptance.
+
 ## What this adaptation changes
 
 | Area | Changes relative to that baseline |

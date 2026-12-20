@@ -195,7 +195,24 @@ judgments before exposing peers' conclusions or a preferred answer. Fresh sessio
 and different providers help separate perspectives but do not prove independent
 errors. Disclose identity exposure, prior feedback and author/reviewer overlap.
 
-Verify findings against code, sources and authorized checks before reconciling.
+As each report arrives, check its claims against the frozen snapshot, sources
+and authorized read-only checks. Keep those observations private until all
+first passes are in. Defer edits to the reviewed files until every reviewer in
+the round has finished or stopped. Use an isolated copy for a reproduction
+that would write files. A missing report remains missing evidence.
+
+For code reviews, ask reviewers to flag redundant tests and helpers. When
+requesting a permanent test, name the realistic regression and explain which
+existing check misses it. Direct proof such as a before/after reproduction
+can suffice for a narrow fix or UI polish. Respect required repository tests
+and rubric gates. Do not penalize a proven fix solely for lacking an optional
+test or add code to improve a score.
+
+Before applying fixes, compare the proposed change with the original goal and
+diff. Prefer a smaller repair. If review would materially expand the change,
+pause that expansion and ask the user with the reason and smallest alternative.
+Keep unresolved required findings visible within the existing round budget.
+
 Retain a reproducible minority finding even when the other reviewers missed it;
 answer-voting research is not a license to vote away a demonstrated failure.
 Record stable finding IDs, affected snapshot/paths, supporting evidence and
